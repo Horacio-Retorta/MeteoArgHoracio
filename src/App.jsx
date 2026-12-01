@@ -92,7 +92,7 @@ async function search(e) {
  const current=data?.current,daily=data?.daily,[condition,WeatherIcon]=codes[current?.weather_code]||['Condición no disponible',CloudSun];
  const today=new Intl.DateTimeFormat('es-AR',{weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(new Date());
  return <div className="shell">
- <aside className={'sidebar '+(menu?'open':'')}><a className="brand"><span className="brandicon"><CloudSun size={26}/></span><span><b>MeteoArg</b><em>Horacio</em><small>METEOROLOGÍA ARGENTINA</small></span></a><label>PLATAFORMA</label><nav>{[['Resumen',Gauge],['Pronóstico',CalendarDays],['Radar',CloudRain],['Mapas',Navigation],['Alertas',Eye]].map(([n,I])=><button className={section===n?'active':''} onClick={() => {
+ <aside className={'sidebar '+(menu?'open':'')}><a className="brand"><span className="brandicon"><CloudSun size={26}/></span><span><b>Clima</b><em>Argentino</em><small>METEOROLOGÍA ARGENTINA</small></span></a><label>PLATAFORMA</label><nav>{[['Resumen',Gauge],['Pronóstico',CalendarDays],['Radar',CloudRain],['Mapas',Navigation],['Alertas',Eye]].map(([n,I])=><button className={section===n?'active':''} onClick={() => {
   console.log('Sección seleccionada:', n);
   setSection(n);
   setMenu(false);
