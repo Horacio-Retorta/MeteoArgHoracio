@@ -96,7 +96,7 @@ async function search(e) {
   console.log('Sección seleccionada:', n);
   setSection(n);
   setMenu(false);
-}}><I size={17}/>{n}{n==='Alertas'&&<small>PRONTO</small>}</button>)}</nav><div className="sidefoot"><i/> Cobertura nacional<p>Información meteorológica para todo el territorio argentino.</p><small>METEOARGHORACIO · V1.0</small></div></aside>
+}}><I size={17}/>{n}{n==='Alertas'&&<small>PRONTO</small>}</button>)}</nav><div className="sidefoot"><i/> Cobertura nacional<p>Información meteorológica para todo el territorio argentino.</p><small>Clima Argentino · V1.0</small></div></aside>
  <main><header><button className="menubtn" onClick={()=>setMenu(!menu)}><Menu/></button><span>Argentina　/　<strong>{section}</strong></span><small><i/> SISTEMA OPERATIVO</small></header><div className="content">
  <div className="welcome"><div><label>CENTRO METEOROLÓGICO DIGITAL</label><h1>El clima de Argentina<span>.</span></h1><p>Datos, pronósticos y seguimiento meteorológico en un solo lugar.</p></div><time><CalendarDays size={15}/>{today}</time></div>
  <form className="search" onSubmit={search}><Search size={18}/><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Buscar una localidad argentina…"/><button>Buscar localidad</button></form>
@@ -193,6 +193,6 @@ async function search(e) {
     <p>Esta sección estará disponible en una próxima etapa.</p>
   </section>
 )}
- <footer>© {new Date().getFullYear()} MeteoArgHoracio <span>Datos: Open-Meteo · Proyecto en desarrollo</span></footer>
+ <footer>© {new Date().getFullYear()} Clima Argentino <span>Datos: Open-Meteo · Proyecto en desarrollo</span></footer>
  </div></main></div>
 }
