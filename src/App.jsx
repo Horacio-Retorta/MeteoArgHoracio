@@ -99,6 +99,79 @@ async function search(e) {
 }}><I size={17}/>{n}{n==='Alertas'&&<small>PRONTO</small>}</button>)}</nav><div className="sidefoot"><i/> Cobertura nacional<p>Información meteorológica para todo el territorio argentino.</p><small>Clima Argentino · V1.0</small></div></aside>
  <main><header><button className="menubtn" onClick={()=>setMenu(!menu)}><Menu/></button><span>Argentina　/　<strong>{section}</strong></span><small><i/> SISTEMA OPERATIVO</small></header><div className="content">
  <div className="welcome"><div><label>CENTRO METEOROLÓGICO DIGITAL</label><h1>El clima de Argentina<span>.</span></h1><p>Datos, pronósticos y seguimiento meteorológico en un solo lugar.</p></div><time><CalendarDays size={15}/>{today}</time></div>
+ 
+<section className="panel" style={{
+  margin: '25px 0',
+  padding: '25px',
+  borderLeft: '4px solid #65a9e8',
+  background: 'linear-gradient(135deg, #172b46, #243e5c)',
+  color: '#ffffff',
+  borderRadius: '14px'
+}}>
+  <div style={{textAlign: 'center'}}>
+    <span style={{
+      fontSize: '12px',
+      letterSpacing: '2px',
+      color: '#a9ccec'
+    }}>
+      HOMENAJE Y RECONOCIMIENTO
+    </span>
+
+    <h2 style={{
+      color: '#ffffff',
+      margin: '14px 0'
+    }}>
+      En memoria de Fernando Confessore
+    </h2>
+
+    <div style={{fontSize: '35px', margin: '12px'}}>
+      🕊️
+    </div>
+
+    <p style={{
+      lineHeight: '1.8',
+      color: '#e0eaf5'
+    }}>
+      Recordamos con respeto a Fernando Confessore,
+      meteorólogo y comunicador que durante décadas
+      acercó la información del tiempo a millones
+      de argentinos.
+    </p>
+
+    <p style={{
+      color: '#c5d8eb',
+      lineHeight: '1.7'
+    }}>
+      Su trayectoria y vocación por la meteorología
+      dejan un recuerdo en quienes valoran la
+      comunicación del conocimiento científico.
+    </p>
+
+    <h3 style={{color: '#ffffff', marginTop: '20px'}}>
+      Gracias, Fernando.
+    </h3>
+
+    <small style={{color: '#a9ccec'}}>
+      1968 – 2026
+    </small>
+
+    <hr style={{
+      border: 'none',
+      borderTop: '1px solid #607995',
+      margin: '20px 0'
+    }}/>
+
+    <p style={{color: '#ffffff', fontWeight: 'bold'}}>
+      Clima Argentino
+    </p>
+
+    <p style={{color: '#d4e2ef', fontSize: '13px'}}>
+      Un proyecto independiente dedicado a acercar
+      la información meteorológica a todo el país.
+    </p>
+  </div>
+</section>
+
  <form className="search" onSubmit={search}><Search size={18}/><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Buscar una localidad argentina…"/><button>Buscar localidad</button></form>
  <div className="cities"><label>ACCESO RÁPIDO</label>{cities.map(c=><button className={city.name===c.name?'chosen':''} onClick={()=>load(c)}>{c.name}</button>)}</div>
  {message&&<div className="message">{message}</div>}
